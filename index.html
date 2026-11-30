@@ -42,8 +42,8 @@ main{padding:28px 0}.hero{text-align:center;padding:35px 12px 30px}.crest{font-s
 <div id="toast" class="toast hidden"></div>
 <script>
 /* Вставь URL и anon key проекта Supabase после его создания. Никогда не публикуй service_role key. */
-const SUPABASE_URL = "ВСТАВЬ_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "ВСТАВЬ_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://zgtohbatugnzkzzezhzk.supabase.co";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpndG9oYmF0dXFueGt6emV6aHprIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwMzgxNzIsImV4cCI6MjExMTYxNDE3Mn0.M9Vv3SjpjdjjFcY7rwPWLGowd19HaOsfvln2H10DBDQ";
 const dbReady = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("ВСТАВЬ") && !SUPABASE_ANON_KEY.includes("ВСТАВЬ");
 const sb = dbReady ? window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY) : null;
 let user=null, profile=null, currentQuiz=[], qIndex=0, qScore=0, qTimer=null, seconds=20, streak=0, duel=null, duelChannel=null, duelQuestions=[], duelIndex=0, duelScore=0, duelTimer=null, duelSeconds=20;
